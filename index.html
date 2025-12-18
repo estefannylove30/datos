@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Datos del usuario</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="caja">
+
+    <h2>Datos del usuario</h2>
+
+    Como te llamas:<br>
+    <input type="text" id="nombre"><br><br>
+
+    Tu fecha de nacimiento:<br>
+    <input type="date" id="fecha"><br><br>
+
+    Cual es tu tipo de sangre:<br>
+    <input type="text" id="sangre"><br><br>
+
+    Tu altura en (pulgadas):<br>
+    <input type="number" id="altura"><br><br>
+
+    Tu peso en (kilogramos):<br>
+    <input type="number" id="peso"><br><br>
+
+    Tu genero:<br>
+    <select id="genero">
+      <option value="f">Femenino</option>
+      <option value="m">Masculino</option>
+    </select><br><br>
+
+    <button onclick="mostrar()">Mostrar datos</button>
+    <p id="icono"></p>
+    <p id="resultado"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+body {
+  background: rgb(234, 241, 241);
+}
+body {
+  background: rgb(200, 226, 236);
+  font-family: Kristen ITC;
+}
+body {
+  background-image: url("imagen1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.caja {
+  width: 600px;
+  background:#a7b3c5;  
+  padding: 15px;
+  margin: 100px auto;
+  border-radius: 10px;
+  text-align: center;
+  
+}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+  -moz-appearance: textfield;
+}
+#icono {
+  font-size: 60px;
+}
